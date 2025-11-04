@@ -1,0 +1,72 @@
+body{
+  margin: 0;
+  padding: 0;
+  background-color: #8cb2d8;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+.wrap{
+  padding-top: 30px;
+  width: 100%;
+
+}
+.dragable-wrap{
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  padding: 15px 25px;
+  border-radius: 40px;
+   /* max-width: 1000px;
+  overflow-x: hidden; */
+  position: relative;
+}
+.dragable-wrap .icon{
+  width: 40px;
+  height: 40px;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f4f4;
+  position: absolute;
+  cursor: pointer;
+}
+/* .dragable-wrap .icon:first-child{
+  display: none;
+} */
+.dragable-wrap .icon-left{
+  left: 15px;
+}
+.dragable-wrap .icon-right{
+  right: 15px;
+}
+.tabs-listed{
+  display: flex;
+  list-style: none;
+  align-items: center;
+  /* justify-content: center; */
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  margin: 0 auto;
+  scroll-behavior: smooth;
+  max-width: 900px;
+}
+.tabs-listed .tab-item{
+  padding: 10px 15px;
+  border-radius: 30px;
+  white-space: nowrap;
+}
+.tabs-listed.dragging{
+  scroll-behavior: smooth;
+}
+.tabs-listed.dragging .tab-item{
+  user-select: none;
+}
+span.icon-right {
+  margin-left: auto;
+}
